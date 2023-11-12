@@ -52,3 +52,4 @@
 2023-11-07 15:48:37 +0000 - update code
 2023-11-07 17:57:50 +0000 - update docs
 2023-11-07 11:57:32 +0000 - refactor module
+2023-11-12 10:23:41 +0000 - improve function
